@@ -1,0 +1,4 @@
+/NetworkAnalysisData
+.venv/
+FullResults.csv
+AvgResults.csv
