@@ -2,7 +2,7 @@
 
 ## 1. Upload NetworkAnalysisData folder into repo
 
-## 2. Intall 'uv':
+## 2. Install 'uv':
 > `pip install uv`
 
 ## 3. Run generate_results.py:
